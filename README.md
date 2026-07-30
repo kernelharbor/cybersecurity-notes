@@ -1,4 +1,4 @@
-# cybersecurity-notes
+# Cybersecurity-notes
 Documenting my cybersecurity learning journey and hands-on projects.
 # Cybersecurity Journey
 
